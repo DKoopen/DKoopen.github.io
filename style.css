@@ -1,0 +1,17 @@
+body {
+    background-color: ghostwhite;
+    font-family: sans-serif
+}
+
+a {
+color: black;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: inline-block;
+    margin: 8px;
+}
